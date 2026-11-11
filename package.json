@@ -1,0 +1,14 @@
+{
+  "name": "vantamc-performance-bot",
+  "version": "1.0.0",
+  "description": "VantaMC | Staff management - performance bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3",
+    "dotenv": "^16.4.5",
+    "exceljs": "^4.4.0"
+  }
+}
